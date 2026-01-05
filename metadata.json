@@ -1,0 +1,5 @@
+{
+  "name": "Professional Invoice Generator",
+  "description": "A web-based admin panel for generating and managing professional invoices with automatic SAR to IDR currency conversion and printable layouts.",
+  "requestFramePermissions": []
+}
